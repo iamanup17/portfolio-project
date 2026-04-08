@@ -21,6 +21,20 @@ export function Timeline() {
   const experiences = [
     {
       type: "work",
+      title: "Senior Developer",
+      company: "Pinnacle Teleservices Pvt Ltd.",
+      location: "Nagpur, India",
+      period: "2026 - Present",
+      description:
+        "Working on enterprise communication and telecom solutions, contributing to the development of scalable web applications and dashboards used in customer engagement and call management systems. Collaborating with cross-functional teams to enhance system performance, usability, and real-time data handling.",
+      achievements: [
+        "Optimized critical pages, improving performance by 40% through code-splitting and lazy loading",
+        "Developed a shared component library adopted across multiple projects",
+        "Improved real-time data rendering for communication dashboards, enhancing user experience",
+      ],
+    },
+    {
+      type: "work",
       title: "Senior Frontend Developer",
       company: "Brainvire Infotech.",
       location: "Mumbai, India",
